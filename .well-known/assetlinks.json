@@ -1,0 +1,13 @@
+[{
+  "relation": [
+    "delegate_permission/common.handle_all_urls",
+    "delegate_permission/common.get_login_creds"
+  ],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.lietrain.passkeylab",
+    "sha256_cert_fingerprints": [
+      "82:9F:68:40:E1:AD:BA:03:91:4D:53:FA:A1:0F:4D:78:68:29:BF:E5:45:B2:3E:23:DB:BC:D8:10:04:57:35:43"
+    ]
+  }
+}]
